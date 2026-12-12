@@ -4,3 +4,5 @@ Disallow: /api/
 Disallow: /report/
 Disallow: /research
 Disallow: /research-results
+
+Sitemap: https://23plusone-happiness-scan.br-ndpeople.com/sitemap.xml
